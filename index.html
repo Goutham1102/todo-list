@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-DoListApp</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="./script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="h-screen">
+
+<div class="grid grid-cols-1 md:grid-cols-2 h-screen">
+  
+  
+  <div class="bg-stone-800 text-white flex flex-col justify-center items-center text-center p-6">
+    <h1 class="text-4xl font-bold"> To-Do List</h1>
+    
+  </div>
+  
+  
+  <div class="flex justify-center items-center bg-stone-700">
+    <div class="bg-white p-6 rounded-2xl shadow-lg w-11/12 max-w-md">
+      <h3 class="text-2xl font-semibold text-center mb-4">My Tasks</h3>
+
+      
+      <div class="flex mb-4">
+        <input id="taskinput" type="text" placeholder="Enter a new task" 
+          class="flex-grow px-3 py-2 border border-gray-300 rounded-l-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+        <button onclick="addTask()"  type="button"  class="bg-blue-600 text-white px-4 py-2 rounded-r-md hover:bg-blue-700">Add</button>
+      </div>
+
+      <ul id="tasklist">
+        
+      </ul>
+    </div>
+    
+  </div>
+
+</div>
+
+</body>
+</html>
